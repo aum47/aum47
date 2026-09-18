@@ -1,7 +1,7 @@
-im aum (if you didnt figure out that already)
+im aum (if you didn't figure out that already)
 
-youll find stuff mostly for android and kernel(s)
+you'll find stuff mostly for android and kernel(s)
 
-doing stuff for on7xreflte that others are not
+doing stuff for ~~on7xreflte~~ roadstr that others are?
 
 this is it.
