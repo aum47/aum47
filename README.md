@@ -1,7 +1,5 @@
-im aum (if you didn't figure out that already)
+im aum and im a student
 
-you'll find stuff mostly for android and kernel(s)
+you'll find stuff mostly for android/kernel(s)
 
-doing stuff for ~~on7xreflte~~ roadstr that others are?
-
-this is it.
+trying to do my best :P
